@@ -1,1 +1,7 @@
-{"mcpServers":{"park-graph":{"url":"https://parkgraph.com/api/mcp"}}}
+{
+  "mcpServers": {
+    "park-graph": {
+      "url": "https://parkgraph.com/api/mcp"
+    }
+  }
+}
