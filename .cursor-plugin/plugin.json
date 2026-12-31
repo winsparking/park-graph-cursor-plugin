@@ -1,1 +1,20 @@
-{"name":"park-graph","description":"Find, price and hold parking at Park Graph lots from Cursor: search lots near a place, get quotes, hold a space and check or extend a session. Payment always completes on parkgraph.com.","version":"1.0.0","author":{"name":"Wins Parking, LLC","email":"support@parkgraph.com"},"homepage":"https://parkgraph.com/developers/mcp","repository":"https://github.com/winsparking/park-graph-cursor-plugin","license":"MIT","keywords":["mcp","parking","maps"]}
+{
+  "name": "park-graph",
+  "version": "2.7.0",
+  "description": "Find and price parking in the US and Canada, or set up your own lot to take payment by phone. The driver always pays on parkgraph.com.",
+  "author": {
+    "name": "Park Graph",
+    "email": "support@parkgraph.com"
+  },
+  "homepage": "https://parkgraph.com/developers/mcp",
+  "license": "MIT",
+  "keywords": [
+    "parking",
+    "mcp",
+    "maps",
+    "travel",
+    "parking-lot-owners",
+    "park-graph"
+  ],
+  "logo": "assets/logo.svg"
+}
